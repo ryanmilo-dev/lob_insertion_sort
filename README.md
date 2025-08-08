@@ -57,3 +57,33 @@ from lob_insertion_sort import guided_insertion_sort
 arr = [5, 2, 9, 1, 5, 6]
 sorted_arr = guided_insertion_sort(arr)
 print(sorted_arr)
+```
+
+---
+
+## Optimized C Comparison
+
+For users interested in performance benchmarking and implementation details, this repository also includes an **optimized C version**:  
+**`lob_insertion_sort_opt_comparison.c`**
+
+This file demonstrates:
+- The optimized `lob_insertion_sort` algorithm in C, including min/max tracking and binary search for efficient insertion.
+- A direct comparison against the C standard library’s highly optimized `qsort` function.
+- Timing benchmarks and correctness verification between the two methods.
+
+**How to use:**
+1. Compile the file with:
+    ```sh
+    gcc -O2 lob_insertion_sort_opt_comparison.c -o lob_opt_comparison
+    ```
+2. Run it:
+    ```sh
+    ./lob_opt_comparison
+    ```
+3. View the output to compare execution time and correctness.
+
+**This side-by-side benchmark highlights the strengths and limitations of educational sorting algorithms versus production-grade library routines.**
+
+Feel free to modify the data generation or array sizes in the C file to further explore algorithmic behavior!
+
+---
